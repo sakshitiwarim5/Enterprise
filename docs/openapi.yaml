@@ -1,0 +1,33 @@
+openapi: 3.0.3
+info:
+  title: DiscvrAI Minimal API
+  version: 0.1.0
+paths:
+  /search:
+    post:
+      summary: Perform search
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                query:
+                  type: string
+                filters:
+                  type: object
+      responses:
+        '200':
+          description: Search results
+  /suggest:
+    get:
+      summary: Autocomplete suggestions
+      parameters:
+        - in: query
+          name: q
+          schema:
+            type: string
+      responses:
+        '200':
+          description: OK

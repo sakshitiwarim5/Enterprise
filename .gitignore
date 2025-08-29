@@ -1,0 +1,13 @@
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment
+.env
+*.env
+
+# Build outputs
+.next/
+dist/
+out/
